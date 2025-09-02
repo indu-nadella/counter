@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bg{
+    background-color: black;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    background-color: white;
+    height: 300px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.heading{
+    font-size: 30px;
+    font-weight: 600px;
+    font-family: sans-serif;
+    color: black;
+}
+.counter{
+    font-size: 30px;
+    font-weight: 600px;
+    font-family: sans-serif;
+    color: black;
+}
